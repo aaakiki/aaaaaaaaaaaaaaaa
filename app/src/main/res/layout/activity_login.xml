@@ -57,12 +57,20 @@
         android:id="@+id/registerLink"
         android:layout_width="wrap_content"
         android:layout_height="48dp"
+<<<<<<< Updated upstream
         android:layout_marginTop="16dp"
+=======
+        android:layout_marginTop="92dp"
+>>>>>>> Stashed changes
         android:clickable="true"
         android:focusable="true"
         android:text="Cadastre-se"
         android:textColor="@android:color/holo_blue_dark"
         app:layout_constraintEnd_toEndOf="parent"
+<<<<<<< Updated upstream
+=======
+        app:layout_constraintHorizontal_bias="0.092"
+>>>>>>> Stashed changes
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/button_login" />
 </androidx.constraintlayout.widget.ConstraintLayout>
