@@ -58,7 +58,11 @@
         android:layout_width="wrap_content"
         android:layout_height="48dp"
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
         android:layout_marginTop="16dp"
+=======
+        android:layout_marginTop="92dp"
+>>>>>>> Stashed changes
 =======
         android:layout_marginTop="92dp"
 >>>>>>> Stashed changes
@@ -68,6 +72,10 @@
         android:textColor="@android:color/holo_blue_dark"
         app:layout_constraintEnd_toEndOf="parent"
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+=======
+        app:layout_constraintHorizontal_bias="0.092"
+>>>>>>> Stashed changes
 =======
         app:layout_constraintHorizontal_bias="0.092"
 >>>>>>> Stashed changes
