@@ -57,28 +57,17 @@
         android:id="@+id/registerLink"
         android:layout_width="wrap_content"
         android:layout_height="48dp"
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-        android:layout_marginTop="16dp"
-=======
-        android:layout_marginTop="92dp"
->>>>>>> Stashed changes
-=======
-        android:layout_marginTop="92dp"
->>>>>>> Stashed changes
-        android:clickable="true"
-        android:focusable="true"
-        android:text="Cadastre-se"
-        android:textColor="@android:color/holo_blue_dark"
-        app:layout_constraintEnd_toEndOf="parent"
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-=======
-        app:layout_constraintHorizontal_bias="0.092"
->>>>>>> Stashed changes
-=======
-        app:layout_constraintHorizontal_bias="0.092"
->>>>>>> Stashed changes
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/button_login" />
+
+    <com.google.android.gms.common.SignInButton
+        android:id="@+id/btnGoogleSignIn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Login com Google"
+        app:layout_constraintTop_toBottomOf="@id/registerLink"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:ignore="MissingConstraints" />
 </androidx.constraintlayout.widget.ConstraintLayout>
